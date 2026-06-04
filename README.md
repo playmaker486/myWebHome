@@ -1,4 +1,8 @@
-# Hana's Corner
+# myWebHome
+
+Web homepage designed by Codex app plugin: Product Design.
+
+## Hana's Corner
 
 A soft anime-style personal tools homepage prototype.
 
